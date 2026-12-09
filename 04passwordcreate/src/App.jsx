@@ -76,7 +76,7 @@ function App() {
           <label>
             <input
               type="checkbox"
-              checked={charAllowed}
+              checked={charAllowed}  
               onChange={() => setCharAllowed((prev) => !prev)}
             />
             Special Characters
